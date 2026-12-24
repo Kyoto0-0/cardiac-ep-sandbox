@@ -1,0 +1,22 @@
+PubMed Database License & Terms Notification
+Recorded: 2026-12-22T20:05:00+05:30
+
+Literature verification for the Aliev-Panfilov (1996) cardiac electrophysiology
+model and S1-S2 cross-field re-entry protocol was performed using the PubMed
+E-utilities API via the pubmed-database skill.
+
+Please review the applicable terms and policies:
+- Disclaimer: https://pubmed.ncbi.nlm.nih.gov/disclaimer/
+- NCBI Policies: https://www.ncbi.nlm.nih.gov/home/about/policies/
+
+Always check the individual license of any paper retrieved via PubMed for
+redistribution or reuse restrictions.
+
+Verified PMIDs referenced during design:
+- https://pubmed.ncbi.nlm.nih.gov/33454534/ (Belhamadia & Rammal 2021)
+- https://pubmed.ncbi.nlm.nih.gov/27357301/ (Beheshti et al. 2016)
+- https://pubmed.ncbi.nlm.nih.gov/16241390/ (Sakaguchi & Fujimoto 2003)
+- https://pubmed.ncbi.nlm.nih.gov/16916080/ (Moreau-Villeger et al. 2006)
+- https://pubmed.ncbi.nlm.nih.gov/9785947/ (Trayanova et al. 1998)
+- https://pubmed.ncbi.nlm.nih.gov/29522372/ (Tomii et al. 2018)
+- https://pubmed.ncbi.nlm.nih.gov/9649363/ (Beaumont et al. 1998)
