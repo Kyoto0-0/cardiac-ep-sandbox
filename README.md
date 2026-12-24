@@ -1,5 +1,7 @@
 # CARDIA-GPU — Real-Time WebGL2 Cardiac Electrophysiology & Defibrillator Sandbox
 
+**Live Demo:** https://kyoto0-0.github.io/cardiac-ep-sandbox/
+
 A 100% client-side, GPU-accelerated **Cardiac Electrophysiology & Biphasic Defibrillator Sandbox** running entirely in **WebGL2** + **Web Audio API** — zero backend, zero external audio/image assets, and zero faked or pre-baked ECG traces.
 
 - Every electrical wave on screen emerges from solving the coupled 2D heterogeneous **Aliev–Panfilov (1996)** reaction-diffusion PDE on GPU ping-pong framebuffers.
