@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use CARDIA-GPU in your work, please cite it using the metadata below."
+title: "CARDIA-GPU: Real-Time WebGL2 Cardiac Electrophysiology & Defibrillator Sandbox"
+type: software
+version: "0.1v"
+date-released: 2026-12-26
+doi: "10.5281/zenodo.25653708"
+license: MIT
+repository-code: "https://github.com/Kyoto0-0/cardiac-ep-sandbox"
+url: "https://kyoto0-0.github.io/cardiac-ep-sandbox/"
+authors:
+  - family-names: "Shaik"
+    given-names: "Amanath Basha"
+    orcid: "https://orcid.org/0009-0000-7176-9114"

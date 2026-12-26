@@ -1,5 +1,7 @@
 # CARDIA-GPU — Real-Time WebGL2 Cardiac Electrophysiology & Defibrillator Sandbox
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25653708.svg)](https://doi.org/10.5281/zenodo.25653708)
+
 **Live Demo:** https://kyoto0-0.github.io/cardiac-ep-sandbox/
 
 A 100% client-side, GPU-accelerated **Cardiac Electrophysiology & Biphasic Defibrillator Sandbox** running entirely in **WebGL2** + **Web Audio API** — zero backend, zero external audio/image assets, and zero faked or pre-baked ECG traces.
@@ -68,3 +70,7 @@ Verified via PubMed (see [`.licenses/pubmed_database_LICENSE.txt`](.licenses/pub
 - Trayanova, Skouibine & Moore (1998) — [PMID 9785947](https://pubmed.ncbi.nlm.nih.gov/9785947/)
 - Tomii et al. (2018) — [PMID 29522372](https://pubmed.ncbi.nlm.nih.gov/29522372/)
 - Beaumont et al. (1998) — [PMID 9649363](https://pubmed.ncbi.nlm.nih.gov/9649363/)
+
+## Citation
+
+If you use this software, please cite it using [`CITATION.cff`](CITATION.cff) or the Zenodo archive DOI [`10.5281/zenodo.25653708`](https://doi.org/10.5281/zenodo.25653708).
